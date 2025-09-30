@@ -4,7 +4,7 @@
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Github][github-shield]][github-url]
 
-![Frontend Screenshot](https://raw.githubusercontent.com/SamiurRahmanMukul/Hotel-Room-Booking-System/main/frontend-screenshot.png)
+![Frontend Screenshot](https://raw.githubusercontent.com/justine-goosline/Hotel-Room-Booking-System/main/frontend-screenshot.png)
 
 # 🏖️ Beach Resort | Hotel Room Booking System
 
@@ -281,7 +281,7 @@ PUT  /api/v1/edit-room-review/:review_id    - Edit review
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/SamiurRahmanMukul/Hotel-Room-Booking-System.git
+git clone https://github.com/justine-goosline/Hotel-Room-Booking-System.git
 cd Hotel-Room-Booking-System
 ```
 
@@ -436,8 +436,8 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 
 - 🌐 Website: [srmukul.com](https://srmukul.com)
 - 📧 Email: [contact@srmukul.com](mailto:contact@srmukul.com)
-- 🐙 GitHub: [@SamiurRahmanMukul](https://github.com/SamiurRahmanMukul)
-- 💼 LinkedIn: [@SamiurRahmanMukul](https://www.linkedin.com/in/SamiurRahmanMukul)
+- 🐙 GitHub: [@justine-goosline](https://github.com/justine-goosline)
+- 💼 LinkedIn: [@justine-goosline](https://www.linkedin.com/in/justine-goosline)
 
 ## 🙏 Acknowledgments
 
@@ -455,11 +455,11 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 
 <!-- my social media links -->
 
-[facebook-url]: https://www.facebook.com/SamiurRahmanMukul
+[facebook-url]: https://www.facebook.com/justine-goosline
 [instagram-url]: https://www.instagram.com/samiur_rahman_mukul
 [twitter-url]: https://www.twitter.com/SamiurRahMukul
-[linkedin-url]: https://www.linkedin.com/in/SamiurRahmanMukul
-[github-url]: https://www.github.com/SamiurRahmanMukul
+[linkedin-url]: https://www.linkedin.com/in/justine-goosline
+[github-url]: https://www.github.com/justine-goosline
 
 <!-- shield icon links -->
 
